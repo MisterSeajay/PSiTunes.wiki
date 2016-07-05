@@ -1,0 +1,1 @@
+Function which will take a sentence and make the leading character of each word a capital letter.
